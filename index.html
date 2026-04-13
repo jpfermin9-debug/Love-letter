@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>💌 Dear Iya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffe6f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 500px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.2s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    #letter {
+      display: none;
+      margin-top: 20px;
+      text-align: left;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .hint {
+      color: #888;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" onclick="revealLetter()">
+    <h2>💌 A Secret Letter</h2>
+    <p class="hint">Click to reveal</p>
+
+    <div id="letter">
+
+      <p><b>Dear Iya,</b></p>
+
+      <p><b>This, a poem of confession</b></p>
+
+      <p>
+        Not of love, but of a million questions<br>
+        A mirror to my heart's unseen confusion<br>
+        That only clarity can put a stop on
+      </p>
+
+      <p>
+        I worry too much? I know<br>
+        Am I too serious? Maybe so<br>
+        But beyond the overthinking, please know<br>
+        I'm this way because I care, too much so
+      </p>
+
+      <p>
+        I care to know if you had a bad day<br>
+        I care for every little word you say<br>
+        I care if I can help you in any little way<br>
+        Now that you know my personality, I also care enough if I should leave or stay
+      </p>
+
+      <p>
+        As days passed, time grew longer, distance farther than ever<br>
+        Silence echoes as my chats remain on delivered<br>
+        Has my message reached her? I wonder<br>
+        Then I find myself smiling as you reply a bit later
+      </p>
+
+      <p>
+        Still, please know that I appreciate your actions<br>
+        I love your voice more than the original versions<br>
+        Your VMs instantly calm my ever so negative delusions<br>
+        And your gifts prove that we share a connection
+      </p>
+
+      <p>
+        So now I write this poem of confession<br>
+        Not of a million questions, but for my loving person<br>
+        Hoping my "I's" turn into "We's"<br>
+        But also accepting what you now feel about me
+      </p>
+
+      <p>
+        With sincerity,<br>
+        <b>from bae</b>
+      </p>
+
+    </div>
+  </div>
+
+  <script>
+    function revealLetter() {
+      document.getElementById("letter").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
